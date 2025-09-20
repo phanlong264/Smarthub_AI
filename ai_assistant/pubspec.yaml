@@ -1,0 +1,92 @@
+name: ai_assistant
+description: An AI Assistant (ChatBot, Image Generator & Language Translator) App Based on ChatGPT developed by Harsh H. Rajpurohit 
+
+publish_to: 'none' 
+
+# App Version
+version: 1.0.2+2
+
+environment:
+  sdk: '>=3.3.0 <3.4.0'
+
+# Dependencies
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # App Write Database (For dynamically getting API Key)
+  appwrite: ^12.0.4
+
+  #  appwrite:
+#    path: ./appwrite
+  # iOS Styled Icons
+  cupertino_icons: ^1.0.8
+
+  # For Google Fonts
+  google_fonts: ^6.2.1
+
+  # For using Lottie Animations
+  lottie: ^3.0.0
+
+  # Hive Database (optimized for small size)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # For Accessing Storage Path
+  path_provider: ^2.0.15
+
+  # For State Management
+  get: ^4.6.6
+  image_picker: ^1.0.7
+  image_gallery_saver: ^2.0.3
+
+  # For Custom Animation
+  flutter_animate: ^4.2.0
+  animated_text_kit: ^4.2.2
+
+  # For API Call
+  http: ^1.1.0
+
+  # For AI Image Generation
+  dart_openai: ^5.1.0
+  cached_network_image: ^3.2.3
+  
+
+
+  # For Sharing Image
+  share_plus: ^10.0.0
+  google_generative_ai: ^0.4.7
+  translator_plus: ^1.0.1
+  flutter_launcher_icons: ^0.14.4
+  shared_preferences: ^2.2.2
+  
+  # For OAuth handling
+  url_launcher: ^6.2.2
+  app_links: ^3.4.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Encourages Good Practices
+  flutter_lints: ^4.0.0
+
+  # For Changing App Icon
+
+flutter:
+  # Enables Material Design
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/lottie/
+
+# Config for App Icon
+flutter_icons:
+  image_path: "assets/images/logo.png"
+  android: true
+  ios: true
+
+# 🔥 Fix build error caused by appwrite pulling in flutter_web_auth_2
+dependency_overrides:
+  flutter_web_auth_2: ^4.1.0
